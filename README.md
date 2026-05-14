@@ -9,12 +9,12 @@
 
 I am a **Cloud-Native Architect & AI Platform Engineer** with 13+ years of experience designing scalable distributed systems on AWS.
 
-I specialize in building:
+I specialise in building:
 
 - Enterprise-grade Microservices
 - Kubernetes-native Cloud Platforms
 - Generative AI & Agentic AI Systems
-- Secure, cost-optimized AWS architectures
+- Secure, cost-optimised AWS architectures
 
 I combine **Cloud Architecture + DevOps + AI Engineering** to build intelligent, production-ready platforms.
 
