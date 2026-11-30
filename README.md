@@ -1,103 +1,94 @@
 ![](https://komarev.com/ghpvc/?username=everythingisdata1&color=dc143c)
 
 <h1 align="center">Hi 👋, I'm Bharat Singh</h1>
-<h3 align="center">Principal Engineer & Cloud  | AWS | Java | GenAI & Agentic Systems | 13+ Years</h3>
+<h3 align="center">Software Engineering Leader | Cloud-Native Architect | AWS | Java | Python | GenAI & Agentic AI</h3>
+<h3 align="center">15+ Years of Engineering Experience</h3>
 
 ---
 
-## 🏗 About Me
+## 🏗️ About Me
 
-I am a **Cloud-Native Architect & AI Platform Engineer** with 13+ years of experience designing scalable distributed systems on AWS.
+I'm a **Cloud-Native Architect and Software Engineering Leader** with 15+ years of experience designing and building enterprise-scale distributed systems across Banking, Financial Services, Healthcare, Aviation, and Government.
 
-I specialise in building:
+I enjoy working at the intersection of **software engineering, cloud architecture, and artificial intelligence** — combining hands-on development with architecture and technical leadership.
 
-- Enterprise-grade Microservices
-- Kubernetes-native Cloud Platforms
-- Generative AI & Agentic AI Systems
-- Secure, cost-optimised AWS architectures
+My engineering interests include:
 
-I combine **Cloud Architecture + DevOps + AI Engineering** to build intelligent, production-ready platforms.
+- Designing scalable, resilient distributed systems and microservices.
+- Building cloud-native platforms on AWS and Kubernetes.
+- Developing Generative AI and Agentic AI applications.
+- Applying enterprise architecture and event-driven design principles.
+- Building secure, observable, and cost-efficient cloud solutions.
 
----
+## 🚀 Current Engineering Focus
 
-## 🤖 Current Focus: Intelligent Cloud Systems
+- **Agentic AI:** Amazon Bedrock AgentCore, Strands Agents SDK, LangGraph.
+- **Generative AI:** LLMs, RAG, tool calling and multi-agent orchestration.
+- **Cloud Architecture:** AWS, serverless, containers and Kubernetes.
+- **Distributed Systems:** Microservices, event-driven architecture and scalability.
+- **AI Engineering:** Production-ready AI applications, evaluation and optimization.
 
-- Agentic AI using LangGraph
-- RAG 2.0 architectures
-- AWS Bedrock & LLM integrations
-- Multi-agent orchestration
-- AI cost optimization & token efficiency
-- Production deployment of AI workloads on Kubernetes
+## 🛠️ Technology Stack
 
----
+### ☁️ Cloud & Infrastructure
+- AWS: EKS, ECS, Lambda, S3, Bedrock, IAM
+- Docker, Kubernetes, Helm
+- Terraform, AWS CDK
+- CI/CD and Infrastructure as Code
 
-## 🛠 Core Technology Stack
-
-### ☁️ Cloud & DevOps
-- AWS (EKS, Lambda, S3, Bedrock, CDK, IAM)
-- Docker & Kubernetes
-- Helm Charts
-- Terraform
-- CI/CD Automation
-
-### 💻 Backend & Architecture
-- Java (Spring Boot, Microservices)
-- Python (FastAPI, AI Services)
+### 💻 Software Engineering
+- Java, Spring Boot
+- Python, FastAPI, Flask
+- REST APIs and Microservices
+- Distributed Systems
 - Event-Driven Architecture
-- Distributed Systems Design
-- Domain-Driven Design (DDD)
+- Domain-Driven Design
 
-### 🤖 AI & Machine Learning
-- LLM Integration
-- RAG Architecture
-- LangChain / LangGraph
-- TensorFlow
-- Scikit-Learn
-- Deep Learning
+### 🤖 Generative AI & Machine Learning
+- Amazon Bedrock & AgentCore
+- Strands Agents SDK
+- LangChain & LangGraph
+- Retrieval-Augmented Generation (RAG)
+- LLM Integration & Multi-Agent Systems
+- TensorFlow & Scikit-learn
 
-### 🗄 Data & Messaging
-- PostgreSQL
+### 🗄️ Data & Messaging
+- PostgreSQL, Oracle
 - Redis
 - RabbitMQ
-- Oracle
-
----
+- Relational and NoSQL databases
 
 ## 🏆 Certifications
 
-- AWS Certified (2x)
-- HashiCorp Certified (1x)
+- AWS Certified – 3 Certifications
+- HashiCorp Certified – 1 Certification
+- GitHub Copilot Certification
 
----
+## 🎯 Engineering Philosophy
 
-## 🎯 What I Deliver
+- Build systems that scale and evolve.
+- Prefer simple, maintainable and resilient architectures.
+- Stay hands-on with code while driving technical direction.
+- Apply AI where it creates measurable business value.
+- Share knowledge and continuously learn.
 
-✔ Scalable & Resilient Cloud Architectures  
-✔ Production-Grade AI Systems  
-✔ Secure & Cost-Optimized AWS Platforms  
-✔ Engineering Leadership & Technical Mentorship  
-
----
-
-## 📊 GitHub Stats
+## 📊 GitHub Statistics
 
 <p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=everythingisdata1&layout=compact" />
+  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=everythingisdata1&layout=compact&theme=default" />
 </p>
 
 <p>
-  <img align="center" src="https://github-readme-stats.vercel.app/api?username=everythingisdata1&show_icons=true" />
+  <img align="center" src="https://github-readme-stats.vercel.app/api?username=everythingisdata1&show_icons=true&theme=default" />
 </p>
 
 <p>
-  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=everythingisdata1" />
+  <img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=everythingisdata1&theme=default" />
 </p>
 
 ---
 
-📫 Email: bharatmca2010@gmail.com  
-🌍 Based in India | Open to Global Cloud & AI Architecture Roles  
+📫 **Email:** bharatmca2010@gmail.com  
+🌍 **Location:** India | Open to Global Opportunities
 
----
-
-⭐ *Designing scalable cloud systems. Building intelligent AI platforms.*
+⭐ *Engineering scalable systems. Architecting cloud platforms. Building intelligent AI solutions.*
